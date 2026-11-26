@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/Soumya9107/Daily-cpp/tree/master/1510-stone-game-iv) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Soumya9107/Daily-cpp/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2029-stone-game-ix](https://github.com/Soumya9107/Daily-cpp/tree/master/2029-stone-game-ix) |
+| [3360-stone-removal-game](https://github.com/Soumya9107/Daily-cpp/tree/master/3360-stone-removal-game) |
 | [3524-find-x-value-of-array-i](https://github.com/Soumya9107/Daily-cpp/tree/master/3524-find-x-value-of-array-i) |
 ## Dynamic Programming
 |  |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Soumya9107/Daily-cpp/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3360-stone-removal-game](https://github.com/Soumya9107/Daily-cpp/tree/master/3360-stone-removal-game) |
 ## Prefix Sum
 |  |
 | ------- |
