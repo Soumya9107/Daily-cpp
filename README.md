@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Soumya9107/Daily-cpp/tree/master/0033-search-in-rotated-sorted-array) |
 | [1386-cinema-seat-allocation](https://github.com/Soumya9107/Daily-cpp/tree/master/1386-cinema-seat-allocation) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumya9107/Daily-cpp/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2029-stone-game-ix](https://github.com/Soumya9107/Daily-cpp/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Soumya9107/Daily-cpp/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Soumya9107/Daily-cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Soumya9107/Daily-cpp/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumya9107/Daily-cpp/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Soumya9107/Daily-cpp/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Soumya9107/Daily-cpp/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Bit Manipulation
@@ -128,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Soumya9107/Daily-cpp/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumya9107/Daily-cpp/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
