@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/Soumya9107/Daily-cpp/tree/master/2029-stone-game-ix) |
 | [3360-stone-removal-game](https://github.com/Soumya9107/Daily-cpp/tree/master/3360-stone-removal-game) |
 | [3524-find-x-value-of-array-i](https://github.com/Soumya9107/Daily-cpp/tree/master/3524-find-x-value-of-array-i) |
+| [3894-traffic-signal-color](https://github.com/Soumya9107/Daily-cpp/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumya9107/Daily-cpp/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Soumya9107/Daily-cpp/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Soumya9107/Daily-cpp/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3894-traffic-signal-color](https://github.com/Soumya9107/Daily-cpp/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Soumya9107/Daily-cpp/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Soumya9107/Daily-cpp/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Soumya9107/Daily-cpp/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
